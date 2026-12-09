@@ -72,6 +72,32 @@
       <string>asciicircum</string>
       <string>underscore</string>
       <string>grave</string>
+      <string>a</string>
+      <string>b</string>
+      <string>c</string>
+      <string>d</string>
+      <string>e</string>
+      <string>f</string>
+      <string>g</string>
+      <string>h</string>
+      <string>i</string>
+      <string>j</string>
+      <string>k</string>
+      <string>l</string>
+      <string>m</string>
+      <string>n</string>
+      <string>o</string>
+      <string>p</string>
+      <string>q</string>
+      <string>r</string>
+      <string>s</string>
+      <string>t</string>
+      <string>u</string>
+      <string>v</string>
+      <string>w</string>
+      <string>x</string>
+      <string>y</string>
+      <string>z</string>
       <string>braceleft</string>
       <string>bar</string>
       <string>braceright</string>
@@ -121,49 +147,114 @@
       <string>Ucircumflex</string>
       <string>Udieresis</string>
       <string>Yacute</string>
+      <string>agrave</string>
+      <string>aacute</string>
+      <string>acircumflex</string>
+      <string>atilde</string>
+      <string>adieresis</string>
+      <string>aring</string>
+      <string>ccedilla</string>
+      <string>egrave</string>
+      <string>eacute</string>
+      <string>ecircumflex</string>
+      <string>edieresis</string>
+      <string>igrave</string>
+      <string>iacute</string>
+      <string>icircumflex</string>
+      <string>idieresis</string>
+      <string>ntilde</string>
+      <string>ograve</string>
+      <string>oacute</string>
+      <string>ocircumflex</string>
+      <string>otilde</string>
+      <string>odieresis</string>
       <string>divide</string>
+      <string>ugrave</string>
+      <string>uacute</string>
+      <string>ucircumflex</string>
+      <string>udieresis</string>
+      <string>yacute</string>
+      <string>ydieresis</string>
       <string>Amacron</string>
+      <string>amacron</string>
       <string>Abreve</string>
+      <string>abreve</string>
       <string>Aogonek</string>
+      <string>aogonek</string>
       <string>Cacute</string>
+      <string>cacute</string>
       <string>Cdotaccent</string>
+      <string>cdotaccent</string>
       <string>Ccaron</string>
+      <string>ccaron</string>
       <string>Dcaron</string>
       <string>Emacron</string>
+      <string>emacron</string>
       <string>Edotaccent</string>
+      <string>edotaccent</string>
       <string>Eogonek</string>
+      <string>eogonek</string>
       <string>Ecaron</string>
+      <string>ecaron</string>
       <string>Gbreve</string>
+      <string>gbreve</string>
       <string>Gdotaccent</string>
+      <string>gdotaccent</string>
       <string>Gcommaaccent</string>
+      <string>gcommaaccent</string>
       <string>Imacron</string>
+      <string>imacron</string>
       <string>Iogonek</string>
+      <string>iogonek</string>
       <string>Idotaccent</string>
       <string>Kcommaaccent</string>
+      <string>kcommaaccent</string>
       <string>Lacute</string>
+      <string>lacute</string>
       <string>Lcommaaccent</string>
+      <string>lcommaaccent</string>
       <string>Nacute</string>
+      <string>nacute</string>
       <string>Ncommaaccent</string>
+      <string>ncommaaccent</string>
       <string>Ncaron</string>
+      <string>ncaron</string>
       <string>Ohungarumlaut</string>
+      <string>ohungarumlaut</string>
       <string>Racute</string>
+      <string>racute</string>
       <string>Rcaron</string>
+      <string>rcaron</string>
       <string>Sacute</string>
+      <string>sacute</string>
       <string>Scedilla</string>
+      <string>scedilla</string>
       <string>Scaron</string>
+      <string>scaron</string>
       <string>Tcaron</string>
       <string>Umacron</string>
+      <string>umacron</string>
       <string>Uring</string>
+      <string>uring</string>
       <string>Uhungarumlaut</string>
+      <string>uhungarumlaut</string>
       <string>Uogonek</string>
+      <string>uogonek</string>
       <string>Wcircumflex</string>
+      <string>wcircumflex</string>
       <string>Ycircumflex</string>
+      <string>ycircumflex</string>
       <string>Ydieresis</string>
       <string>Zacute</string>
+      <string>zacute</string>
       <string>Zdotaccent</string>
+      <string>zdotaccent</string>
       <string>Zcaron</string>
+      <string>zcaron</string>
       <string>Scommaaccent</string>
+      <string>scommaaccent</string>
       <string>Tcommaaccent</string>
+      <string>tcommaaccent</string>
       <string>apostrophemod</string>
       <string>circumflex</string>
       <string>caron</string>
@@ -246,9 +337,13 @@
       <string>Uhungarumlaut-cy</string>
       <string>Chedieresis-cy</string>
       <string>Wgrave</string>
+      <string>wgrave</string>
       <string>Wacute</string>
+      <string>wacute</string>
       <string>Wdieresis</string>
+      <string>wdieresis</string>
       <string>Ygrave</string>
+      <string>ygrave</string>
       <string>endash</string>
       <string>emdash</string>
       <string>quoteleft</string>
@@ -586,13 +681,31 @@
       <string>base</string>
       <key>Zhedieresis-cy</key>
       <string>base</string>
+      <key>a</key>
+      <string>base</string>
+      <key>aacute</key>
+      <string>base</string>
+      <key>abreve</key>
+      <string>base</string>
+      <key>acircumflex</key>
+      <string>base</string>
       <key>acute</key>
       <string>base</string>
       <key>acutecomb</key>
       <string>mark</string>
+      <key>adieresis</key>
+      <string>base</string>
+      <key>agrave</key>
+      <string>base</string>
+      <key>amacron</key>
+      <string>base</string>
       <key>ampersand</key>
       <string>base</string>
+      <key>aogonek</key>
+      <string>base</string>
       <key>apostrophemod</key>
+      <string>base</string>
+      <key>aring</key>
       <string>base</string>
       <key>asciicircum</key>
       <string>base</string>
@@ -601,6 +714,10 @@
       <key>asterisk</key>
       <string>base</string>
       <key>at</key>
+      <string>base</string>
+      <key>atilde</key>
+      <string>base</string>
+      <key>b</key>
       <string>base</string>
       <key>backslash</key>
       <string>base</string>
@@ -620,12 +737,22 @@
       <string>mark</string>
       <key>bullet</key>
       <string>base</string>
+      <key>c</key>
+      <string>base</string>
+      <key>cacute</key>
+      <string>base</string>
       <key>caron</key>
       <string>base</string>
       <key>caroncomb</key>
       <string>mark</string>
       <key>caroncomb.alt</key>
       <string>mark</string>
+      <key>ccaron</key>
+      <string>base</string>
+      <key>ccedilla</key>
+      <string>base</string>
+      <key>cdotaccent</key>
+      <string>base</string>
       <key>cedilla</key>
       <string>base</string>
       <key>cedillacomb</key>
@@ -644,6 +771,8 @@
       <string>mark</string>
       <key>copyright</key>
       <string>base</string>
+      <key>d</key>
+      <string>base</string>
       <key>degree</key>
       <string>base</string>
       <key>dieresis</key>
@@ -658,13 +787,31 @@
       <string>base</string>
       <key>dotaccentcomb</key>
       <string>mark</string>
+      <key>e</key>
+      <string>base</string>
+      <key>eacute</key>
+      <string>base</string>
+      <key>ecaron</key>
+      <string>base</string>
+      <key>ecircumflex</key>
+      <string>base</string>
+      <key>edieresis</key>
+      <string>base</string>
+      <key>edotaccent</key>
+      <string>base</string>
+      <key>egrave</key>
+      <string>base</string>
       <key>eight</key>
       <string>base</string>
       <key>ellipsis</key>
       <string>base</string>
+      <key>emacron</key>
+      <string>base</string>
       <key>emdash</key>
       <string>base</string>
       <key>endash</key>
+      <string>base</string>
+      <key>eogonek</key>
       <string>base</string>
       <key>equal</key>
       <string>base</string>
@@ -674,9 +821,19 @@
       <string>base</string>
       <key>exclamdown</key>
       <string>base</string>
+      <key>f</key>
+      <string>base</string>
       <key>five</key>
       <string>base</string>
       <key>four</key>
+      <string>base</string>
+      <key>g</key>
+      <string>base</string>
+      <key>gbreve</key>
+      <string>base</string>
+      <key>gcommaaccent</key>
+      <string>base</string>
+      <key>gdotaccent</key>
       <string>base</string>
       <key>grave</key>
       <string>base</string>
@@ -692,15 +849,45 @@
       <string>base</string>
       <key>guilsinglright</key>
       <string>base</string>
+      <key>h</key>
+      <string>base</string>
       <key>hungarumlaut</key>
       <string>base</string>
       <key>hungarumlautcomb</key>
       <string>mark</string>
       <key>hyphen</key>
       <string>base</string>
+      <key>i</key>
+      <string>base</string>
+      <key>iacute</key>
+      <string>base</string>
+      <key>icircumflex</key>
+      <string>base</string>
+      <key>idieresis</key>
+      <string>base</string>
       <key>idotaccent</key>
       <string>base</string>
+      <key>igrave</key>
+      <string>base</string>
+      <key>imacron</key>
+      <string>base</string>
+      <key>iogonek</key>
+      <string>base</string>
+      <key>j</key>
+      <string>base</string>
+      <key>k</key>
+      <string>base</string>
+      <key>kcommaaccent</key>
+      <string>base</string>
+      <key>l</key>
+      <string>base</string>
+      <key>lacute</key>
+      <string>base</string>
+      <key>lcommaaccent</key>
+      <string>base</string>
       <key>less</key>
+      <string>base</string>
+      <key>m</key>
       <string>base</string>
       <key>macron</key>
       <string>base</string>
@@ -710,19 +897,45 @@
       <string>base</string>
       <key>multiply</key>
       <string>base</string>
+      <key>n</key>
+      <string>base</string>
+      <key>nacute</key>
+      <string>base</string>
       <key>nbspace</key>
       <string>base</string>
+      <key>ncaron</key>
+      <string>base</string>
+      <key>ncommaaccent</key>
+      <string>base</string>
       <key>nine</key>
+      <string>base</string>
+      <key>ntilde</key>
       <string>base</string>
       <key>numbersign</key>
       <string>base</string>
       <key>numero</key>
       <string>base</string>
+      <key>o</key>
+      <string>base</string>
+      <key>oacute</key>
+      <string>base</string>
+      <key>ocircumflex</key>
+      <string>base</string>
+      <key>odieresis</key>
+      <string>base</string>
       <key>ogonek</key>
       <string>base</string>
       <key>ogonekcomb</key>
       <string>mark</string>
+      <key>ograve</key>
+      <string>base</string>
+      <key>ohungarumlaut</key>
+      <string>base</string>
       <key>one</key>
+      <string>base</string>
+      <key>otilde</key>
+      <string>base</string>
+      <key>p</key>
       <string>base</string>
       <key>paragraph</key>
       <string>base</string>
@@ -741,6 +954,8 @@
       <key>periodcentered.loclCAT.case</key>
       <string>base</string>
       <key>plus</key>
+      <string>base</string>
+      <key>q</key>
       <string>base</string>
       <key>question</key>
       <string>base</string>
@@ -762,12 +977,28 @@
       <string>base</string>
       <key>quotesingle</key>
       <string>base</string>
+      <key>r</key>
+      <string>base</string>
+      <key>racute</key>
+      <string>base</string>
+      <key>rcaron</key>
+      <string>base</string>
       <key>registered</key>
       <string>base</string>
       <key>ring</key>
       <string>base</string>
       <key>ringcomb</key>
       <string>mark</string>
+      <key>s</key>
+      <string>base</string>
+      <key>sacute</key>
+      <string>base</string>
+      <key>scaron</key>
+      <string>base</string>
+      <key>scedilla</key>
+      <string>base</string>
+      <key>scommaaccent</key>
+      <string>base</string>
       <key>section</key>
       <string>base</string>
       <key>semicolon</key>
@@ -782,6 +1013,10 @@
       <string>base</string>
       <key>sterling</key>
       <string>base</string>
+      <key>t</key>
+      <string>base</string>
+      <key>tcommaaccent</key>
+      <string>base</string>
       <key>three</key>
       <string>base</string>
       <key>tilde</key>
@@ -792,9 +1027,59 @@
       <string>base</string>
       <key>two</key>
       <string>base</string>
+      <key>u</key>
+      <string>base</string>
+      <key>uacute</key>
+      <string>base</string>
+      <key>ucircumflex</key>
+      <string>base</string>
+      <key>udieresis</key>
+      <string>base</string>
+      <key>ugrave</key>
+      <string>base</string>
+      <key>uhungarumlaut</key>
+      <string>base</string>
+      <key>umacron</key>
+      <string>base</string>
       <key>underscore</key>
       <string>base</string>
+      <key>uogonek</key>
+      <string>base</string>
+      <key>uring</key>
+      <string>base</string>
+      <key>v</key>
+      <string>base</string>
+      <key>w</key>
+      <string>base</string>
+      <key>wacute</key>
+      <string>base</string>
+      <key>wcircumflex</key>
+      <string>base</string>
+      <key>wdieresis</key>
+      <string>base</string>
+      <key>wgrave</key>
+      <string>base</string>
+      <key>x</key>
+      <string>base</string>
+      <key>y</key>
+      <string>base</string>
+      <key>yacute</key>
+      <string>base</string>
+      <key>ycircumflex</key>
+      <string>base</string>
+      <key>ydieresis</key>
+      <string>base</string>
       <key>yen</key>
+      <string>base</string>
+      <key>ygrave</key>
+      <string>base</string>
+      <key>z</key>
+      <string>base</string>
+      <key>zacute</key>
+      <string>base</string>
+      <key>zcaron</key>
+      <string>base</string>
+      <key>zdotaccent</key>
       <string>base</string>
       <key>zero</key>
       <string>base</string>
@@ -949,6 +1234,8 @@
       <string>uni0307</string>
       <key>euro</key>
       <string>Euro</string>
+      <key>gcommaaccent</key>
+      <string>uni0123</string>
       <key>guillemetleft</key>
       <string>guillemotleft</string>
       <key>guillemetright</key>
@@ -957,16 +1244,26 @@
       <string>uni030B</string>
       <key>idotaccent</key>
       <string>i.loclTRK</string>
+      <key>kcommaaccent</key>
+      <string>uni0137</string>
+      <key>lcommaaccent</key>
+      <string>uni013C</string>
       <key>macroncomb</key>
       <string>uni0304</string>
       <key>nbspace</key>
       <string>uni00A0</string>
+      <key>ncommaaccent</key>
+      <string>uni0146</string>
       <key>numero</key>
       <string>uni2116</string>
       <key>ogonekcomb</key>
       <string>uni0328</string>
       <key>ringcomb</key>
       <string>uni030A</string>
+      <key>scommaaccent</key>
+      <string>uni0219</string>
+      <key>tcommaaccent</key>
+      <string>uni021B</string>
     </dict>
   </dict>
 </plist>

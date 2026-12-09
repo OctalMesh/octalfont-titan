@@ -316,14 +316,32 @@
     <string>Z_he-cy.glif</string>
     <key>Zhedieresis-cy</key>
     <string>Z_hedieresis-cy.glif</string>
+    <key>a</key>
+    <string>a.glif</string>
+    <key>aacute</key>
+    <string>aacute.glif</string>
+    <key>abreve</key>
+    <string>abreve.glif</string>
+    <key>acircumflex</key>
+    <string>acircumflex.glif</string>
     <key>acute</key>
     <string>acute.glif</string>
     <key>acutecomb</key>
     <string>acutecomb.glif</string>
+    <key>adieresis</key>
+    <string>adieresis.glif</string>
+    <key>agrave</key>
+    <string>agrave.glif</string>
+    <key>amacron</key>
+    <string>amacron.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
+    <key>aogonek</key>
+    <string>aogonek.glif</string>
     <key>apostrophemod</key>
     <string>apostrophemod.glif</string>
+    <key>aring</key>
+    <string>aring.glif</string>
     <key>asciicircum</key>
     <string>asciicircum.glif</string>
     <key>asciitilde</key>
@@ -332,6 +350,10 @@
     <string>asterisk.glif</string>
     <key>at</key>
     <string>at.glif</string>
+    <key>atilde</key>
+    <string>atilde.glif</string>
+    <key>b</key>
+    <string>b.glif</string>
     <key>backslash</key>
     <string>backslash.glif</string>
     <key>bar</key>
@@ -350,12 +372,22 @@
     <string>brevecomb.glif</string>
     <key>bullet</key>
     <string>bullet.glif</string>
+    <key>c</key>
+    <string>c.glif</string>
+    <key>cacute</key>
+    <string>cacute.glif</string>
     <key>caron</key>
     <string>caron.glif</string>
     <key>caroncomb</key>
     <string>caroncomb.glif</string>
     <key>caroncomb.alt</key>
     <string>caroncomb.alt.glif</string>
+    <key>ccaron</key>
+    <string>ccaron.glif</string>
+    <key>ccedilla</key>
+    <string>ccedilla.glif</string>
+    <key>cdotaccent</key>
+    <string>cdotaccent.glif</string>
     <key>cedilla</key>
     <string>cedilla.glif</string>
     <key>cedillacomb</key>
@@ -374,6 +406,8 @@
     <string>commaaccentcomb.glif</string>
     <key>copyright</key>
     <string>copyright.glif</string>
+    <key>d</key>
+    <string>d.glif</string>
     <key>degree</key>
     <string>degree.glif</string>
     <key>dieresis</key>
@@ -388,14 +422,32 @@
     <string>dotaccent.glif</string>
     <key>dotaccentcomb</key>
     <string>dotaccentcomb.glif</string>
+    <key>e</key>
+    <string>e.glif</string>
+    <key>eacute</key>
+    <string>eacute.glif</string>
+    <key>ecaron</key>
+    <string>ecaron.glif</string>
+    <key>ecircumflex</key>
+    <string>ecircumflex.glif</string>
+    <key>edieresis</key>
+    <string>edieresis.glif</string>
+    <key>edotaccent</key>
+    <string>edotaccent.glif</string>
+    <key>egrave</key>
+    <string>egrave.glif</string>
     <key>eight</key>
     <string>eight.glif</string>
     <key>ellipsis</key>
     <string>ellipsis.glif</string>
+    <key>emacron</key>
+    <string>emacron.glif</string>
     <key>emdash</key>
     <string>emdash.glif</string>
     <key>endash</key>
     <string>endash.glif</string>
+    <key>eogonek</key>
+    <string>eogonek.glif</string>
     <key>equal</key>
     <string>equal.glif</string>
     <key>euro</key>
@@ -404,10 +456,20 @@
     <string>exclam.glif</string>
     <key>exclamdown</key>
     <string>exclamdown.glif</string>
+    <key>f</key>
+    <string>f.glif</string>
     <key>five</key>
     <string>five.glif</string>
     <key>four</key>
     <string>four.glif</string>
+    <key>g</key>
+    <string>g.glif</string>
+    <key>gbreve</key>
+    <string>gbreve.glif</string>
+    <key>gcommaaccent</key>
+    <string>gcommaaccent.glif</string>
+    <key>gdotaccent</key>
+    <string>gdotaccent.glif</string>
     <key>grave</key>
     <string>grave.glif</string>
     <key>gravecomb</key>
@@ -422,16 +484,46 @@
     <string>guilsinglleft.glif</string>
     <key>guilsinglright</key>
     <string>guilsinglright.glif</string>
+    <key>h</key>
+    <string>h.glif</string>
     <key>hungarumlaut</key>
     <string>hungarumlaut.glif</string>
     <key>hungarumlautcomb</key>
     <string>hungarumlautcomb.glif</string>
     <key>hyphen</key>
     <string>hyphen.glif</string>
+    <key>i</key>
+    <string>i.glif</string>
+    <key>iacute</key>
+    <string>iacute.glif</string>
+    <key>icircumflex</key>
+    <string>icircumflex.glif</string>
+    <key>idieresis</key>
+    <string>idieresis.glif</string>
     <key>idotaccent</key>
     <string>idotaccent.glif</string>
+    <key>igrave</key>
+    <string>igrave.glif</string>
+    <key>imacron</key>
+    <string>imacron.glif</string>
+    <key>iogonek</key>
+    <string>iogonek.glif</string>
+    <key>j</key>
+    <string>j.glif</string>
+    <key>k</key>
+    <string>k.glif</string>
+    <key>kcommaaccent</key>
+    <string>kcommaaccent.glif</string>
+    <key>l</key>
+    <string>l.glif</string>
+    <key>lacute</key>
+    <string>lacute.glif</string>
+    <key>lcommaaccent</key>
+    <string>lcommaaccent.glif</string>
     <key>less</key>
     <string>less.glif</string>
+    <key>m</key>
+    <string>m.glif</string>
     <key>macron</key>
     <string>macron.glif</string>
     <key>macroncomb</key>
@@ -440,20 +532,46 @@
     <string>minus.glif</string>
     <key>multiply</key>
     <string>multiply.glif</string>
+    <key>n</key>
+    <string>n.glif</string>
+    <key>nacute</key>
+    <string>nacute.glif</string>
     <key>nbspace</key>
     <string>nbspace.glif</string>
+    <key>ncaron</key>
+    <string>ncaron.glif</string>
+    <key>ncommaaccent</key>
+    <string>ncommaaccent.glif</string>
     <key>nine</key>
     <string>nine.glif</string>
+    <key>ntilde</key>
+    <string>ntilde.glif</string>
     <key>numbersign</key>
     <string>numbersign.glif</string>
     <key>numero</key>
     <string>numero.glif</string>
+    <key>o</key>
+    <string>o.glif</string>
+    <key>oacute</key>
+    <string>oacute.glif</string>
+    <key>ocircumflex</key>
+    <string>ocircumflex.glif</string>
+    <key>odieresis</key>
+    <string>odieresis.glif</string>
     <key>ogonek</key>
     <string>ogonek.glif</string>
     <key>ogonekcomb</key>
     <string>ogonekcomb.glif</string>
+    <key>ograve</key>
+    <string>ograve.glif</string>
+    <key>ohungarumlaut</key>
+    <string>ohungarumlaut.glif</string>
     <key>one</key>
     <string>one.glif</string>
+    <key>otilde</key>
+    <string>otilde.glif</string>
+    <key>p</key>
+    <string>p.glif</string>
     <key>paragraph</key>
     <string>paragraph.glif</string>
     <key>parenleft</key>
@@ -472,6 +590,8 @@
     <string>periodcentered.loclC_A_T_.case.glif</string>
     <key>plus</key>
     <string>plus.glif</string>
+    <key>q</key>
+    <string>q.glif</string>
     <key>question</key>
     <string>question.glif</string>
     <key>questiondown</key>
@@ -492,12 +612,28 @@
     <string>quotesinglbase.glif</string>
     <key>quotesingle</key>
     <string>quotesingle.glif</string>
+    <key>r</key>
+    <string>r.glif</string>
+    <key>racute</key>
+    <string>racute.glif</string>
+    <key>rcaron</key>
+    <string>rcaron.glif</string>
     <key>registered</key>
     <string>registered.glif</string>
     <key>ring</key>
     <string>ring.glif</string>
     <key>ringcomb</key>
     <string>ringcomb.glif</string>
+    <key>s</key>
+    <string>s.glif</string>
+    <key>sacute</key>
+    <string>sacute.glif</string>
+    <key>scaron</key>
+    <string>scaron.glif</string>
+    <key>scedilla</key>
+    <string>scedilla.glif</string>
+    <key>scommaaccent</key>
+    <string>scommaaccent.glif</string>
     <key>section</key>
     <string>section.glif</string>
     <key>semicolon</key>
@@ -512,6 +648,10 @@
     <string>space.glif</string>
     <key>sterling</key>
     <string>sterling.glif</string>
+    <key>t</key>
+    <string>t.glif</string>
+    <key>tcommaaccent</key>
+    <string>tcommaaccent.glif</string>
     <key>three</key>
     <string>three.glif</string>
     <key>tilde</key>
@@ -522,10 +662,60 @@
     <string>trademark.glif</string>
     <key>two</key>
     <string>two.glif</string>
+    <key>u</key>
+    <string>u.glif</string>
+    <key>uacute</key>
+    <string>uacute.glif</string>
+    <key>ucircumflex</key>
+    <string>ucircumflex.glif</string>
+    <key>udieresis</key>
+    <string>udieresis.glif</string>
+    <key>ugrave</key>
+    <string>ugrave.glif</string>
+    <key>uhungarumlaut</key>
+    <string>uhungarumlaut.glif</string>
+    <key>umacron</key>
+    <string>umacron.glif</string>
     <key>underscore</key>
     <string>underscore.glif</string>
+    <key>uogonek</key>
+    <string>uogonek.glif</string>
+    <key>uring</key>
+    <string>uring.glif</string>
+    <key>v</key>
+    <string>v.glif</string>
+    <key>w</key>
+    <string>w.glif</string>
+    <key>wacute</key>
+    <string>wacute.glif</string>
+    <key>wcircumflex</key>
+    <string>wcircumflex.glif</string>
+    <key>wdieresis</key>
+    <string>wdieresis.glif</string>
+    <key>wgrave</key>
+    <string>wgrave.glif</string>
+    <key>x</key>
+    <string>x.glif</string>
+    <key>y</key>
+    <string>y.glif</string>
+    <key>yacute</key>
+    <string>yacute.glif</string>
+    <key>ycircumflex</key>
+    <string>ycircumflex.glif</string>
+    <key>ydieresis</key>
+    <string>ydieresis.glif</string>
     <key>yen</key>
     <string>yen.glif</string>
+    <key>ygrave</key>
+    <string>ygrave.glif</string>
+    <key>z</key>
+    <string>z.glif</string>
+    <key>zacute</key>
+    <string>zacute.glif</string>
+    <key>zcaron</key>
+    <string>zcaron.glif</string>
+    <key>zdotaccent</key>
+    <string>zdotaccent.glif</string>
     <key>zero</key>
     <string>zero.glif</string>
   </dict>
