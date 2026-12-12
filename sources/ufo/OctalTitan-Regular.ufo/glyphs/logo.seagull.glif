@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logo.seagull" format="2">
+  <advance width="850"/>
+  <unicode hex="E002"/>
+  <outline>
+    <contour>
+      <point x="565.0" y="308.995" type="line"/>
+      <point x="565.0" y="490.0" type="line"/>
+      <point x="775.0" y="700.0" type="line"/>
+      <point x="576.259" y="700.0" type="line"/>
+      <point x="425.0" y="548.736" type="line"/>
+      <point x="425.0" y="448.995" type="line"/>
+      <point x="278.498" y="595.498" type="line"/>
+      <point x="159.0" y="616.0" type="line"/>
+      <point x="179.502" y="496.502" type="line"/>
+      <point x="326.005" y="350.0" type="line"/>
+      <point x="226.27" y="350.0" type="line"/>
+      <point x="75.0" y="198.725" type="line"/>
+      <point x="75.0" y="0.0" type="line"/>
+      <point x="285.0" y="210.0" type="line"/>
+      <point x="466.005" y="210.0" type="line"/>
+      <point x="503.331" y="172.675" type="line"/>
+      <point x="565.0" y="0.0" type="line"/>
+      <point x="775.0" y="210.0" type="line"/>
+      <point x="602.325" y="271.669" type="line"/>
+    </contour>
+  </outline>
+</glyph>
