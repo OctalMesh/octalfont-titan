@@ -64,7 +64,7 @@
     <key>openTypeOS2WinAscent</key>
     <integer>1118</integer>
     <key>openTypeOS2WinDescent</key>
-    <integer>410</integer>
+    <integer>550</integer>
     <key>postscriptFontName</key>
     <string>OctalTitan-Regular</string>
     <key>postscriptIsFixedPitch</key>
@@ -86,6 +86,6 @@
     <key>versionMinor</key>
     <integer>0</integer>
     <key>xHeight</key>
-    <integer>500</integer>
+    <integer>560</integer>
   </dict>
 </plist>

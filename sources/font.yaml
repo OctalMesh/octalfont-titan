@@ -20,7 +20,14 @@ glyphsets:
 scripts: [Latn, Cyrl]
 
 # SVG artboard is 1000 units; y=0 is cap height, y=1000 is the baseline.
-svg: {artboard: 1000}
+# A taller artboard (1200) says nothing about which side the extra space is on,
+# so `overflow` does: descenders grow down, capital accents grow up.
+svg:
+  artboard: 1000
+  overflow:
+    default: down
+    up: [Lu]
+    center: [dollar]
 
 spacing:
   mode: monospace
@@ -32,7 +39,7 @@ spacing:
 metrics:
   upm: 1000
   cap_height: 700
-  x_height: 500
+  x_height: 560
   ascender: 1050
   descender: -300
 
