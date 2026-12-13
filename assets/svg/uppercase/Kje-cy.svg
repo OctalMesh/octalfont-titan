@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200">
+  <style>
+    :root { color-scheme: light dark; }
+    svg * { fill: #000; }
+    @media (prefers-color-scheme: dark) { svg * { fill: #fff; } }
+  </style>
+  <path d="M1000 200H800V424.264L624.264 600H200V200H0V1200H200V800H624.264L800 975.736V1200H1000V892.893L807.107 700L1000 507.107ZM320 0V200H680V0Z"/>
+</svg>

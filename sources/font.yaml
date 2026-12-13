@@ -43,6 +43,34 @@ metrics:
   ascender: 1050
   descender: -300
 
+# Custom glyphs
+codepoints:
+  logo.belay: [ 0xE000, 0x2693 ]
+  logo.commodore: 0xE001
+  logo.seagull: 0xE002
+
+# Output sets for `octalfont assets`
+assets:
+  readme:
+    format: svg
+    out: assets/svg
+    frame: artboard          # same coordinates as the source SVGs
+    theme:
+      light: "#000"
+      dark: "#fff"
+    keep_empty: true         # the README table links every drawn file
+    exclude: []
+
+  telegram:
+    format: png
+    out: assets/telegram-emoji
+    size: 100
+    padding: 0.2             # 200 of 1000 on every side
+    frame: fixed             # common baseline for the whole pack
+    color: "#000000"
+    antialias: false
+    exclude: [.notdef, "*comb*", "*.loclCAT*"]
+
 # Extra gftools-builder options, merged over the generated defaults.
 build:
   buildOTF: false
