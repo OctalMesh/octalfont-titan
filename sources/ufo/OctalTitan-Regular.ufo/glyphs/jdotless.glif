@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotless" format="2">
+  <advance width="850"/>
+  <unicode hex="0237"/>
+  <anchor x="446" y="460" name="top"/>
+  <anchor x="446" y="-40" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="495.0" y="420.0" type="line"/>
+      <point x="495.0" y="280.0" type="line"/>
+      <point x="635.0" y="280.0" type="line"/>
+      <point x="635.0" y="206.77" type="line"/>
+      <point x="568.23" y="140.0" type="line"/>
+      <point x="281.77" y="140.0" type="line"/>
+      <point x="215.001" y="206.77" type="line"/>
+      <point x="116.138" y="107.903" type="line"/>
+      <point x="224.041" y="-0.001" type="line"/>
+      <point x="625.961" y="-0.001" type="line"/>
+      <point x="775.001" y="149.039" type="line"/>
+      <point x="775.001" y="419.999" type="line"/>
+      <point x="495.001" y="419.999" type="line"/>
+    </contour>
+  </outline>
+</glyph>
