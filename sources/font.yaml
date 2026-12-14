@@ -12,7 +12,9 @@ manufacturer_url: https://octalmesh.com
 description: Monospaced geometric display typeface built from straight strokes and sharp corners.
 
 masters:
-  - {style: Regular, weight: 400, svg: svg}
+  - style: Regular
+    weight: 400
+    svg: svg
 
 glyphsets:
   required: [GF_Latin_Core]

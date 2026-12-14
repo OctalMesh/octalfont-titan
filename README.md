@@ -1,4 +1,4 @@
-<!--suppress HtmlDeprecatedAttribute, HtmlUnknownTarget -->
+<!--suppress HtmlDeprecatedAttribute, HtmlUnknownTarget, MarkdownTablePipeInCodeSpan -->
 <div align="center">
   <!--
   =====================
@@ -120,16 +120,25 @@ jsDelivr and unpkg serve it automatically, if you prefer a CDN.
   <h2>Building</h2>
 </div>
 
+You need [Git](https://git-scm.com) and
+[uv](https://docs.astral.sh/uv/getting-started/installation/); `uv` downloads
+Python itself.
+On macOS and Linux the compiler also needs cairo (`brew install cairo pkg-config`
+or `sudo apt install libcairo2-dev pkg-config`).
+
 ```sh
-git clone https://github.com/OctalMesh/octalfont-titan && cd octalfont-titan
-python -m venv .venv && . .venv/bin/activate # Windows: .venv\Scripts\activate
-pip install -r requirements.txt              # installs the pinned octalfont[build]
-octalfont check --missing                    # fonts requirement checks
-octalfont build                              # sources/ -> fonts/
+git clone https://github.com/OctalMesh/octalfont-titan
+cd octalfont-titan
+uv venv --python 3.12
+uv pip install -r requirements.txt       # the pinned version of the build tool
+uv run octalfont check --missing         # legal files, metrics, glyph coverage
+uv run octalfont build                   # sources/ -> fonts/
 ```
 
 The build tool lives in [OctalFont](https://github.com/OctalMesh/OctalFont); its
-pinned version is in `requirements.txt`. See the
+pinned version is in `requirements.txt`. To try an unreleased version of the
+tool, clone OctalFont next to this repository and run
+`uv pip install -e "../OctalFont[build,assets]"`. See the
 [Build Guide](https://github.com/OctalMesh/OctalFont/blob/release/docs/technical/build.md)
 for every command.
 
