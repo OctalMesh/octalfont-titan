@@ -566,6 +566,8 @@
     <string>idieresis-cy.glif</string>
     <key>idotaccent</key>
     <string>idotaccent.glif</string>
+    <key>idotless</key>
+    <string>idotless.glif</string>
     <key>ie-cy</key>
     <string>ie-cy.glif</string>
     <key>iebreve-cy</key>
@@ -586,6 +588,8 @@
     <string>iogonek.glif</string>
     <key>j</key>
     <string>j.glif</string>
+    <key>jdotless</key>
+    <string>jdotless.glif</string>
     <key>je-cy</key>
     <string>je-cy.glif</string>
     <key>k</key>

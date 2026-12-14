@@ -213,6 +213,7 @@
       <string>Iogonek</string>
       <string>iogonek</string>
       <string>Idotaccent</string>
+      <string>idotless</string>
       <string>Kcommaaccent</string>
       <string>kcommaaccent</string>
       <string>Lacute</string>
@@ -264,6 +265,7 @@
       <string>scommaaccent</string>
       <string>Tcommaaccent</string>
       <string>tcommaaccent</string>
+      <string>jdotless</string>
       <string>apostrophemod</string>
       <string>circumflex</string>
       <string>caron</string>
@@ -1000,6 +1002,8 @@
       <string>base</string>
       <key>idotaccent</key>
       <string>base</string>
+      <key>idotless</key>
+      <string>base</string>
       <key>ie-cy</key>
       <string>base</string>
       <key>iebreve-cy</key>
@@ -1019,6 +1023,8 @@
       <key>iogonek</key>
       <string>base</string>
       <key>j</key>
+      <string>base</string>
+      <key>jdotless</key>
       <string>base</string>
       <key>je-cy</key>
       <string>base</string>
@@ -1497,6 +1503,8 @@
       <string>uni04E5</string>
       <key>idotaccent</key>
       <string>i.loclTRK</string>
+      <key>idotless</key>
+      <string>dotlessi</string>
       <key>ie-cy</key>
       <string>uni0435</string>
       <key>iebreve-cy</key>
@@ -1509,6 +1517,8 @@
       <string>uni04E3</string>
       <key>io-cy</key>
       <string>uni0451</string>
+      <key>jdotless</key>
+      <string>uni0237</string>
       <key>je-cy</key>
       <string>uni0458</string>
       <key>ka-cy</key>
