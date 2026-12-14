@@ -3,7 +3,7 @@
   <advance width="850"/>
   <unicode hex="00EF"/>
   <outline>
-    <component base="i"/>
-    <component base="dieresiscomb" xOffset="425" yOffset="180"/>
+    <component base="idotless"/>
+    <component base="dieresiscomb" xOffset="425" yOffset="-100"/>
   </outline>
 </glyph>
