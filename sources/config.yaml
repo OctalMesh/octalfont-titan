@@ -4,7 +4,7 @@ sources:
 familyName: Octal Titan
 buildVariable: false
 buildTTF: true
-buildOTF: false
-buildWebfont: false
+buildOTF: true
+buildWebfont: true
 cleanUp: true
 autohintTTF: false

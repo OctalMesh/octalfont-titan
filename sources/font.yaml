@@ -3,7 +3,7 @@
 family: Octal Titan
 version: "0.000"
 copyright_year: 2025
-repository: https://github.com/OctalMesh/octalfont-titan
+repository: https://github.com/octalmesh/octalfont-titan
 vendor_id: OCTM
 designer: Nykon Hrytsyshyn
 designer_url: https://nykon.me
@@ -18,7 +18,7 @@ masters:
 
 glyphsets:
   required: [GF_Latin_Core]
-  optional: [GF_Cyrillic_Plus]   # add GF_Latin_Vietnamese to build Vietnamese composites
+  optional: [GF_Cyrillic_Plus]
 scripts: [Latn, Cyrl]
 
 # SVG artboard is 1000 units; y=0 is cap height, y=1000 is the baseline.
@@ -75,5 +75,6 @@ assets:
 
 # Extra gftools-builder options, merged over the generated defaults.
 build:
-  buildOTF: false
-  buildWebfont: false
+  buildTTF: true
+  buildOTF: true
+  buildWebfont: true
