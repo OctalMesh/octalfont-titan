@@ -7,7 +7,7 @@
 # the npm package (self-hostable WOFF2 + CSS); the repository variable         #
 # PUBLISH_NPM=true publishes it to npmjs.com.                                  #
 #                                                                              #
-# The logic lives in OctalMesh/OctalFont, pinned to a tag: update the          #
+# The logic lives in 'octalmesh/octalfont', pinned to a tag: update the        #
 # "@v0.1.0" suffix together with the octalfont pin in requirements.txt.        #
 #                                                                              #
 # See: RELEASING.md - for more details on the release process.                 #
@@ -27,5 +27,5 @@ permissions:
 jobs:
   publish:
     name: "Publish"
-    uses: OctalMesh/OctalFont/.github/workflows/reusable-font-publish.yaml@dev
+    uses: octalmesh/octalfont/.github/workflows/reusable-font-publish.yaml@dev
     secrets: "inherit"

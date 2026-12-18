@@ -5,7 +5,7 @@ described by a **changeset**: a small Markdown file in this directory. The
 release automation collects them, picks the highest bump level, regenerates
 `sources/`, writes `CHANGELOG.md` and opens the release pull request. The whole
 flow is described in
-[RELEASING.md](https://github.com/OctalMesh/OctalFont/blob/release/RELEASING.md).
+[RELEASING.md](https://github.com/octalmesh/octalfont/blob/release/RELEASING.md).
 
 ## Add one
 

@@ -5,8 +5,8 @@
 # Font Bakery on every push to dev and release, and on every pull request      #
 # targeting either branch. Pull requests into dev must carry a changeset.      #
 #                                                                              #
-# The logic lives in OctalMesh/OctalFont (reusable-font-ci.yaml), pinned to a  #
-# tag: update the "@v0.1.0" suffix together with the octalfont pin in          #
+# The logic lives in 'octalmesh/octalfont' (reusable-font-ci.yaml), pinned to  #
+# a tag: update the "@v0.1.0" suffix together with the octalfont pin in        #
 # requirements.txt.                                                            #
 #                                                                              #
 # Skip tags (anywhere in commit message or PR title):                          #
@@ -33,4 +33,4 @@ permissions:
 jobs:
   build:
     name: "Build"
-    uses: OctalMesh/OctalFont/.github/workflows/reusable-font-ci.yaml@dev
+    uses: octalmesh/octalfont/.github/workflows/reusable-font-ci.yaml@dev

@@ -2,7 +2,7 @@
 #                        Dependabot Configuration File                         #
 # ============================================================================ #
 # Keeps GitHub Actions and the reusable workflow references from               #
-# OctalMesh/OctalFont up to date by opening pull requests on a weekly          #
+# 'octalmesh/octalfont' up to date by opening pull requests on a weekly        #
 # schedule. The octalfont pin in requirements.txt is bumped by hand together   #
 # with the workflow reference.                                                 #
 #                                                                              #

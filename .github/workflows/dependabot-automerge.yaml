@@ -2,7 +2,7 @@
 #                        Dependabot Auto-merge Workflow                        #
 # ============================================================================ #
 # Enables auto-merge for Dependabot pull requests that only contain semver     #
-# patch updates. The logic lives in OctalMesh/OctalFont, pinned to a tag like  #
+# patch updates. The logic lives in 'octalmesh/octalfont', pinned to tag like  #
 # the other callers (reusable-dependabot-automerge.yaml). The workflow ref of  #
 # OctalFont itself is never auto-merged: it moves with the octalfont pin.      #
 # ============================================================================ #
@@ -22,5 +22,5 @@ jobs:
   automerge:
     name: "Auto-merge"
     if: github.actor == 'dependabot[bot]'
-    uses: OctalMesh/OctalFont/.github/workflows/reusable-dependabot-automerge.yaml@dev
+    uses: octalmesh/octalfont/.github/workflows/reusable-dependabot-automerge.yaml@dev
     secrets: "inherit"

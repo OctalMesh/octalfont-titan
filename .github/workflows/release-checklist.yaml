@@ -3,7 +3,7 @@
 # ============================================================================ #
 # Keeps the "Before merging" boxes of the release PR truthful: ticked when     #
 # CI / CodeQL / Readiness are green and when the PR leaves draft, unticked     #
-# again otherwise. The logic lives in OctalMesh/OctalFont, pinned to a tag     #
+# again otherwise. The logic lives in 'octalmesh/octalfont', pinned to a tag   #
 # like the other callers (reusable-release-checklist.yaml).                    #
 #                                                                              #
 # See: RELEASING.md - for more details on the release process.                 #
@@ -32,4 +32,4 @@ jobs:
   checklist:
     name: "Checklist"
     if: github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'release-candidate'
-    uses: OctalMesh/OctalFont/.github/workflows/reusable-release-checklist.yaml@dev
+    uses: octalmesh/octalfont/.github/workflows/reusable-release-checklist.yaml@dev

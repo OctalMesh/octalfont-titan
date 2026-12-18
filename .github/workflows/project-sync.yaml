@@ -4,7 +4,7 @@
 # Labels pull requests by the type of their title, keeps them (and the issues  #
 # they close) in step with the OctalMesh project (Status, Size, Priority) and  #
 # moves everything to Released when a GitHub Release is published. The logic   #
-# lives in OctalMesh/OctalFont (reusable-project-sync.yaml), pinned to a tag   #
+# lives in 'octalmesh/octalfont' (reusable-project-sync.yaml), pinned to a tag #
 # like the other callers.                                                      #
 #                                                                              #
 # pull_request_target is deliberate: pull requests from forks need the App     #
@@ -35,5 +35,5 @@ permissions:
 jobs:
   project-sync:
     name: "Project Sync"
-    uses: OctalMesh/OctalFont/.github/workflows/reusable-project-sync.yaml@dev
+    uses: octalmesh/octalfont/.github/workflows/reusable-project-sync.yaml@dev
     secrets: "inherit"
