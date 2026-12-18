@@ -157,6 +157,7 @@
       <string>atilde</string>
       <string>adieresis</string>
       <string>aring</string>
+      <string>ae</string>
       <string>ccedilla</string>
       <string>egrave</string>
       <string>eacute</string>
@@ -173,6 +174,7 @@
       <string>otilde</string>
       <string>odieresis</string>
       <string>divide</string>
+      <string>oslash</string>
       <string>ugrave</string>
       <string>uacute</string>
       <string>ucircumflex</string>
@@ -382,10 +384,25 @@
       <string>dzhe-cy</string>
       <string>Geupturn-cy</string>
       <string>geupturn-cy</string>
+      <string>Gestroke-cy</string>
+      <string>gestroke-cy</string>
+      <string>Gemiddlehook-cy</string>
+      <string>gemiddlehook-cy</string>
+      <string>EnGe-cy</string>
+      <string>Ustraight-cy</string>
+      <string>ustraight-cy</string>
+      <string>Ustraightstroke-cy</string>
+      <string>ustraightstroke-cy</string>
+      <string>Shha-cy</string>
+      <string>shha-cy</string>
+      <string>Palochka-cy</string>
       <string>Abreve-cy</string>
       <string>abreve-cy</string>
+      <string>Aie-cy</string>
+      <string>aie-cy</string>
       <string>Iebreve-cy</string>
       <string>iebreve-cy</string>
+      <string>schwa-cy</string>
       <string>Zhedieresis-cy</string>
       <string>zhedieresis-cy</string>
       <string>Zedieresis-cy</string>
@@ -396,6 +413,8 @@
       <string>idieresis-cy</string>
       <string>Odieresis-cy</string>
       <string>odieresis-cy</string>
+      <string>Obarred-cy</string>
+      <string>obarred-cy</string>
       <string>Umacron-cy</string>
       <string>umacron-cy</string>
       <string>Udieresis-cy</string>
@@ -457,6 +476,8 @@
       <key>Adieresis</key>
       <string>base</string>
       <key>Agrave</key>
+      <string>base</string>
+      <key>Aie-cy</key>
       <string>base</string>
       <key>Amacron</key>
       <string>base</string>
@@ -524,6 +545,8 @@
       <string>base</string>
       <key>En-cy</key>
       <string>base</string>
+      <key>EnGe-cy</key>
+      <string>base</string>
       <key>Eogonek</key>
       <string>base</string>
       <key>Er-cy</key>
@@ -545,6 +568,10 @@
       <key>Gdotaccent</key>
       <string>base</string>
       <key>Ge-cy</key>
+      <string>base</string>
+      <key>Gemiddlehook-cy</key>
+      <string>base</string>
+      <key>Gestroke-cy</key>
       <string>base</string>
       <key>Geupturn-cy</key>
       <string>base</string>
@@ -636,6 +663,8 @@
       <string>base</string>
       <key>Oacute</key>
       <string>base</string>
+      <key>Obarred-cy</key>
+      <string>base</string>
       <key>Ocircumflex</key>
       <string>base</string>
       <key>Odieresis</key>
@@ -651,6 +680,8 @@
       <key>Otilde</key>
       <string>base</string>
       <key>P</key>
+      <string>base</string>
+      <key>Palochka-cy</key>
       <string>base</string>
       <key>Pe-cy</key>
       <string>base</string>
@@ -675,6 +706,8 @@
       <key>Sha-cy</key>
       <string>base</string>
       <key>Shcha-cy</key>
+      <string>base</string>
+      <key>Shha-cy</key>
       <string>base</string>
       <key>Softsign-cy</key>
       <string>base</string>
@@ -719,6 +752,10 @@
       <key>Uring</key>
       <string>base</string>
       <key>Ushort-cy</key>
+      <string>base</string>
+      <key>Ustraight-cy</key>
+      <string>base</string>
+      <key>Ustraightstroke-cy</key>
       <string>base</string>
       <key>V</key>
       <string>base</string>
@@ -788,7 +825,11 @@
       <string>mark</string>
       <key>adieresis</key>
       <string>base</string>
+      <key>ae</key>
+      <string>base</string>
       <key>agrave</key>
+      <string>base</string>
+      <key>aie-cy</key>
       <string>base</string>
       <key>amacron</key>
       <string>base</string>
@@ -958,6 +999,10 @@
       <string>base</string>
       <key>ge-cy</key>
       <string>base</string>
+      <key>gemiddlehook-cy</key>
+      <string>base</string>
+      <key>gestroke-cy</key>
+      <string>base</string>
       <key>geupturn-cy</key>
       <string>base</string>
       <key>gje-cy</key>
@@ -1088,6 +1133,8 @@
       <string>base</string>
       <key>oacute</key>
       <string>base</string>
+      <key>obarred-cy</key>
+      <string>base</string>
       <key>ocircumflex</key>
       <string>base</string>
       <key>odieresis</key>
@@ -1103,6 +1150,8 @@
       <key>ohungarumlaut</key>
       <string>base</string>
       <key>one</key>
+      <string>base</string>
+      <key>oslash</key>
       <string>base</string>
       <key>otilde</key>
       <string>base</string>
@@ -1170,6 +1219,8 @@
       <string>base</string>
       <key>scedilla</key>
       <string>base</string>
+      <key>schwa-cy</key>
+      <string>base</string>
       <key>scommaaccent</key>
       <string>base</string>
       <key>section</key>
@@ -1181,6 +1232,8 @@
       <key>sha-cy</key>
       <string>base</string>
       <key>shcha-cy</key>
+      <string>base</string>
+      <key>shha-cy</key>
       <string>base</string>
       <key>six</key>
       <string>base</string>
@@ -1241,6 +1294,10 @@
       <key>uring</key>
       <string>base</string>
       <key>ushort-cy</key>
+      <string>base</string>
+      <key>ustraight-cy</key>
+      <string>base</string>
+      <key>ustraightstroke-cy</key>
       <string>base</string>
       <key>v</key>
       <string>base</string>
@@ -1303,6 +1360,8 @@
       <string>uni0410</string>
       <key>Abreve-cy</key>
       <string>uni04D0</string>
+      <key>Aie-cy</key>
+      <string>uni04D4</string>
       <key>Be-cy</key>
       <string>uni0411</string>
       <key>Che-cy</key>
@@ -1327,6 +1386,8 @@
       <string>uni041C</string>
       <key>En-cy</key>
       <string>uni041D</string>
+      <key>EnGe-cy</key>
+      <string>uni04A4</string>
       <key>Er-cy</key>
       <string>uni0420</string>
       <key>Ereversed-cy</key>
@@ -1337,6 +1398,10 @@
       <string>uni0122</string>
       <key>Ge-cy</key>
       <string>uni0413</string>
+      <key>Gemiddlehook-cy</key>
+      <string>uni0494</string>
+      <key>Gestroke-cy</key>
+      <string>uni0492</string>
       <key>Geupturn-cy</key>
       <string>uni0490</string>
       <key>Gje-cy</key>
@@ -1379,8 +1444,12 @@
       <string>uni040A</string>
       <key>O-cy</key>
       <string>uni041E</string>
+      <key>Obarred-cy</key>
+      <string>uni04E8</string>
       <key>Odieresis-cy</key>
       <string>uni04E6</string>
+      <key>Palochka-cy</key>
+      <string>uni04C0</string>
       <key>Pe-cy</key>
       <string>uni041F</string>
       <key>Scommaaccent</key>
@@ -1389,6 +1458,8 @@
       <string>uni0428</string>
       <key>Shcha-cy</key>
       <string>uni0429</string>
+      <key>Shha-cy</key>
+      <string>uni04BA</string>
       <key>Softsign-cy</key>
       <string>uni042C</string>
       <key>Tcommaaccent</key>
@@ -1409,6 +1480,10 @@
       <string>uni04EE</string>
       <key>Ushort-cy</key>
       <string>uni040E</string>
+      <key>Ustraight-cy</key>
+      <string>uni04AE</string>
+      <key>Ustraightstroke-cy</key>
+      <string>uni04B0</string>
       <key>Ve-cy</key>
       <string>uni0412</string>
       <key>Ya-cy</key>
@@ -1431,6 +1506,8 @@
       <string>uni0430</string>
       <key>abreve-cy</key>
       <string>uni04D1</string>
+      <key>aie-cy</key>
+      <string>uni04D5</string>
       <key>apostrophemod</key>
       <string>uni02BC</string>
       <key>be-cy</key>
@@ -1483,6 +1560,10 @@
       <string>uni0123</string>
       <key>ge-cy</key>
       <string>uni0433</string>
+      <key>gemiddlehook-cy</key>
+      <string>uni0495</string>
+      <key>gestroke-cy</key>
+      <string>uni0493</string>
       <key>geupturn-cy</key>
       <string>uni0491</string>
       <key>gje-cy</key>
@@ -1543,6 +1624,8 @@
       <string>uni2116</string>
       <key>o-cy</key>
       <string>uni043E</string>
+      <key>obarred-cy</key>
+      <string>uni04E9</string>
       <key>odieresis-cy</key>
       <string>uni04E7</string>
       <key>ogonekcomb</key>
@@ -1551,12 +1634,16 @@
       <string>uni043F</string>
       <key>ringcomb</key>
       <string>uni030A</string>
+      <key>schwa-cy</key>
+      <string>uni04D9</string>
       <key>scommaaccent</key>
       <string>uni0219</string>
       <key>sha-cy</key>
       <string>uni0448</string>
       <key>shcha-cy</key>
       <string>uni0449</string>
+      <key>shha-cy</key>
+      <string>uni04BB</string>
       <key>softsign-cy</key>
       <string>uni044C</string>
       <key>tcommaaccent</key>
@@ -1577,6 +1664,10 @@
       <string>uni04EF</string>
       <key>ushort-cy</key>
       <string>uni045E</string>
+      <key>ustraight-cy</key>
+      <string>uni04AF</string>
+      <key>ustraightstroke-cy</key>
+      <string>uni04B1</string>
       <key>ve-cy</key>
       <string>uni0432</string>
       <key>ya-cy</key>

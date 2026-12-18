@@ -29,6 +29,15 @@ svg:
   overflow:
     default: down
     up: [Lu]
+    down:
+      - Gemiddlehook-cy
+      - Zhedescender-cy
+      - Zedescender-cy
+      - Kadescender-cy
+      - Endescender-cy
+      - Esdescender-cy
+      - Hadescender-cy
+      - Chedescender-cy
     center: [dollar]
 
 spacing:

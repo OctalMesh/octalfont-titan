@@ -22,6 +22,8 @@
     <string>A_dieresis.glif</string>
     <key>Agrave</key>
     <string>A_grave.glif</string>
+    <key>Aie-cy</key>
+    <string>A_ie-cy.glif</string>
     <key>Amacron</key>
     <string>A_macron.glif</string>
     <key>Aogonek</key>
@@ -88,6 +90,8 @@
     <string>E_macron.glif</string>
     <key>En-cy</key>
     <string>E_n-cy.glif</string>
+    <key>EnGe-cy</key>
+    <string>E_nG_e-cy.glif</string>
     <key>Eogonek</key>
     <string>E_ogonek.glif</string>
     <key>Er-cy</key>
@@ -110,6 +114,10 @@
     <string>G_dotaccent.glif</string>
     <key>Ge-cy</key>
     <string>G_e-cy.glif</string>
+    <key>Gemiddlehook-cy</key>
+    <string>G_emiddlehook-cy.glif</string>
+    <key>Gestroke-cy</key>
+    <string>G_estroke-cy.glif</string>
     <key>Geupturn-cy</key>
     <string>G_eupturn-cy.glif</string>
     <key>Gje-cy</key>
@@ -200,6 +208,8 @@
     <string>O_E_.glif</string>
     <key>Oacute</key>
     <string>O_acute.glif</string>
+    <key>Obarred-cy</key>
+    <string>O_barred-cy.glif</string>
     <key>Ocircumflex</key>
     <string>O_circumflex.glif</string>
     <key>Odieresis</key>
@@ -216,6 +226,8 @@
     <string>O_tilde.glif</string>
     <key>P</key>
     <string>P_.glif</string>
+    <key>Palochka-cy</key>
+    <string>P_alochka-cy.glif</string>
     <key>Pe-cy</key>
     <string>P_e-cy.glif</string>
     <key>Q</key>
@@ -240,6 +252,8 @@
     <string>S_ha-cy.glif</string>
     <key>Shcha-cy</key>
     <string>S_hcha-cy.glif</string>
+    <key>Shha-cy</key>
+    <string>S_hha-cy.glif</string>
     <key>Softsign-cy</key>
     <string>S_oftsign-cy.glif</string>
     <key>T</key>
@@ -284,6 +298,10 @@
     <string>U_ring.glif</string>
     <key>Ushort-cy</key>
     <string>U_short-cy.glif</string>
+    <key>Ustraight-cy</key>
+    <string>U_straight-cy.glif</string>
+    <key>Ustraightstroke-cy</key>
+    <string>U_straightstroke-cy.glif</string>
     <key>V</key>
     <string>V_.glif</string>
     <key>Ve-cy</key>
@@ -352,8 +370,12 @@
     <string>acutecomb.glif</string>
     <key>adieresis</key>
     <string>adieresis.glif</string>
+    <key>ae</key>
+    <string>ae.glif</string>
     <key>agrave</key>
     <string>agrave.glif</string>
+    <key>aie-cy</key>
+    <string>aie-cy.glif</string>
     <key>amacron</key>
     <string>amacron.glif</string>
     <key>ampersand</key>
@@ -522,6 +544,10 @@
     <string>gdotaccent.glif</string>
     <key>ge-cy</key>
     <string>ge-cy.glif</string>
+    <key>gemiddlehook-cy</key>
+    <string>gemiddlehook-cy.glif</string>
+    <key>gestroke-cy</key>
+    <string>gestroke-cy.glif</string>
     <key>geupturn-cy</key>
     <string>geupturn-cy.glif</string>
     <key>gje-cy</key>
@@ -652,6 +678,8 @@
     <string>o-cy.glif</string>
     <key>oacute</key>
     <string>oacute.glif</string>
+    <key>obarred-cy</key>
+    <string>obarred-cy.glif</string>
     <key>ocircumflex</key>
     <string>ocircumflex.glif</string>
     <key>odieresis</key>
@@ -668,6 +696,8 @@
     <string>ohungarumlaut.glif</string>
     <key>one</key>
     <string>one.glif</string>
+    <key>oslash</key>
+    <string>oslash.glif</string>
     <key>otilde</key>
     <string>otilde.glif</string>
     <key>p</key>
@@ -734,6 +764,8 @@
     <string>scaron.glif</string>
     <key>scedilla</key>
     <string>scedilla.glif</string>
+    <key>schwa-cy</key>
+    <string>schwa-cy.glif</string>
     <key>scommaaccent</key>
     <string>scommaaccent.glif</string>
     <key>section</key>
@@ -746,6 +778,8 @@
     <string>sha-cy.glif</string>
     <key>shcha-cy</key>
     <string>shcha-cy.glif</string>
+    <key>shha-cy</key>
+    <string>shha-cy.glif</string>
     <key>six</key>
     <string>six.glif</string>
     <key>slash</key>
@@ -806,6 +840,10 @@
     <string>uring.glif</string>
     <key>ushort-cy</key>
     <string>ushort-cy.glif</string>
+    <key>ustraight-cy</key>
+    <string>ustraight-cy.glif</string>
+    <key>ustraightstroke-cy</key>
+    <string>ustraightstroke-cy.glif</string>
     <key>v</key>
     <string>v.glif</string>
     <key>ve-cy</key>
