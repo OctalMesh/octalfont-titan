@@ -65,13 +65,13 @@
   -->
   <h6>
     <br />
-    <a rel="noopener noreferrer" href="https://github.com/octalmesh/octalfont/blob/release/docs/CODE_OF_CONDUCT.md">Code of Conduct</a>
+    <a rel="noopener noreferrer" href="docs/CODE_OF_CONDUCT.md">Code of Conduct</a>
     ·
-    <a rel="noopener noreferrer" href="https://github.com/octalmesh/octalfont/blob/release/docs/CONTRIBUTING.md">Contributing</a>
+    <a rel="noopener noreferrer" href="docs/CONTRIBUTING.md">Contributing</a>
     ·
-    <a rel="noopener noreferrer" href="https://github.com/octalmesh/octalfont/blob/release/docs/SECURITY.md">Security</a>
+    <a rel="noopener noreferrer" href="docs/SECURITY.md">Security</a>
     ·
-    <a rel="noopener noreferrer" href="https://github.com/octalmesh/octalfont/blob/release/docs/SUPPORT.md">Support</a>
+    <a rel="noopener noreferrer" href="docs/SUPPORT.md">Support</a>
     ·
     <a rel="noopener noreferrer" href="docs/ACCESSIBILITY.md">Accessibility</a>
     ·

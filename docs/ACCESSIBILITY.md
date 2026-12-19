@@ -7,6 +7,14 @@
     ·
     <a rel="noopener noreferrer" href="../README.md">Readme</a>
     ·
+    <a rel="noopener noreferrer" href="CODE_OF_CONDUCT.md">Code of Conduct</a>
+    ·
+    <a rel="noopener noreferrer" href="CONTRIBUTING.md">Contributing</a>
+    ·
+    <a rel="noopener noreferrer" href="SECURITY.md">Security Policy</a>
+    ·
+    <a rel="noopener noreferrer" href="SUPPORT.md">Support</a>
+    ·
     <a rel="noopener noreferrer" href="https://github.com/octalmesh/octalfont/blob/release/docs/ACCESSIBILITY.md">OctalFont Accessibility</a>
     ·
     <a rel="noopener noreferrer" href="../OFL.txt">License OFL</a>
