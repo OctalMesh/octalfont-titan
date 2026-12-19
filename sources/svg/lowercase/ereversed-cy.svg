@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <style>
+    :root { color-scheme: light dark; }
+    svg * { fill: #000; }
+    @media (prefers-color-scheme: dark) { svg * { fill: #fff; } }
+  </style>
+  <polygon points="704.615 400 0 400 0 200 787.085 200 1000 412.915 1000 787.085 787.085 1000 0 1000 0 800 704.615 800 800 700 800 700 200 700 200 500 800 500 800 499.979 704.615 400"/>
+</svg>

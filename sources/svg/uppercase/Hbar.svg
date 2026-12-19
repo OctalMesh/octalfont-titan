@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <path d="M800,0v100H200V0H0v1000h200v-400h600v400h200V0h-200ZM800,400H200v-100h600v100Z"/>
+</svg>

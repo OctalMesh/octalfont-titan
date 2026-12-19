@@ -1,0 +1,90 @@
+# Single source of truth for Octal Titan. Everything else in sources/ is generated:
+#   octalfont sources   ->  ufo/, OctalTitan.designspace, config.yaml
+family: Octal Titan
+version: "1.000"
+copyright_year: 2025
+repository: https://github.com/octalmesh/octalfont-titan
+vendor_id: OCTM
+designer: Nykon Hrytsyshyn
+designer_url: https://nykon.me
+manufacturer: OctalMesh
+manufacturer_url: https://octalmesh.com
+description: Monospaced geometric display typeface built from straight strokes and sharp corners.
+
+masters:
+  - style: Regular
+    weight: 400
+    svg: svg
+
+glyphsets:
+  required: [GF_Latin_Core]
+  optional: [GF_Cyrillic_Plus]
+scripts: [Latn, Cyrl]
+
+# SVG artboard is 1000 units; y=0 is cap height, y=1000 is the baseline.
+# A taller artboard (1200) says nothing about which side the extra space is on,
+# so `overflow` does: descenders grow down, capital accents grow up.
+svg:
+  artboard: 1000
+  overflow:
+    default: down
+    up: [Lu]
+    down:
+      - Gemiddlehook-cy
+      - Zhedescender-cy
+      - Zedescender-cy
+      - Kadescender-cy
+      - Endescender-cy
+      - Esdescender-cy
+      - Hadescender-cy
+      - Chedescender-cy
+    center: [dollar]
+
+spacing:
+  mode: monospace
+  advance: 850          # 700 glyph body + 75 + 75 side bearings
+  zero_width_marks: true
+
+# Ascender should clear the tallest glyph (currently Acircumflex = 1118, see
+# `octalfont check`); the check reports it, so the number is not repeated here
+# to avoid going stale.
+metrics:
+  upm: 1000
+  cap_height: 700
+  x_height: 560
+  ascender: 1050
+  descender: -300
+
+# Custom glyphs
+codepoints:
+  logo.belay: [ 0xE000, 0x2693 ]
+  logo.commodore: 0xE001
+  logo.seagull: 0xE002
+
+# Output sets for `octalfont assets`
+assets:
+  readme:
+    format: svg
+    out: assets/svg
+    frame: artboard          # same coordinates as the source SVGs
+    theme:
+      light: "#000"
+      dark: "#fff"
+    keep_empty: true         # the README table links every drawn file
+    exclude: []
+
+  telegram:
+    format: png
+    out: assets/telegram-emoji
+    size: 100
+    padding: 0.2             # 200 of 1000 on every side
+    frame: fixed             # common baseline for the whole pack
+    color: "#000000"
+    antialias: false
+    exclude: [.notdef, "*comb*", "*.loclCAT*"]
+
+# Extra gftools-builder options, merged over the generated defaults.
+build:
+  buildTTF: true
+  buildOTF: true
+  buildWebfont: true
