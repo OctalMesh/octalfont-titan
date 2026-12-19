@@ -64,7 +64,7 @@
     <key>openTypeOS2WinAscent</key>
     <integer>1118</integer>
     <key>openTypeOS2WinDescent</key>
-    <integer>550</integer>
+    <integer>410</integer>
     <key>postscriptFontName</key>
     <string>OctalTitan-Regular</string>
     <key>postscriptIsFixedPitch</key>

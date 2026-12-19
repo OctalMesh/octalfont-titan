@@ -45,8 +45,9 @@ spacing:
   advance: 850          # 700 glyph body + 75 + 75 side bearings
   zero_width_marks: true
 
-# Ascender must clear the tallest glyph (Aacute = 1037); `octalfont check` verifies it.
-# Metrics cannot change after release, so settle them (and Vietnamese) before 1.000.
+# Ascender should clear the tallest glyph (currently Acircumflex = 1118, see
+# `octalfont check`); the check reports it, so the number is not repeated here
+# to avoid going stale.
 metrics:
   upm: 1000
   cap_height: 700

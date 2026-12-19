@@ -9,11 +9,16 @@ marks:
   ogonekcomb:      {gap: 0, anchor_x: right}
   commaaccentcomb: {gap: 0}
 
-# Per resulting glyph, per mark: nudge dx/dy or replace the gap.
+# Per resulting glyph, per mark: nudge dx/dy, replace the gap or force the `side`.
 # overrides:
 #   Aacute: {acutecomb: {dx: 10}}
 #   Ccedilla: {cedillacomb: {gap: -20}}
-overrides: {}
+#
+# Unicode decomposes U+0123 as g + U+0327 (a mark BELOW), but Latvian ģ carries
+# its comma ABOVE the letter. Until a turned-comma mark is drawn the ordinary
+# comma is placed above, which at least stays clear of the descender.
+overrides:
+  gcommaaccent: {cedillacomb: {side: above, gap: 40}}
 
 # Explicit base anchors for glyphs whose bbox centre is wrong.
 # anchors:
